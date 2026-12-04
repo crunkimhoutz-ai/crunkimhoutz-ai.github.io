@@ -1,0 +1,146 @@
+{
+ "days": [
+  {
+   "date": "2026-12-03",
+   "intro": "Erste Ausgabe: Switch 2 bekommt Monster Hunter Wilds, Nvidia plant angeblich schon die RTX 60, und Oxford kürt ein KI-Wort zum Wort des Jahres.",
+   "posts": [
+    {
+     "cat": "gaming",
+     "title": "Game Pass: 14 neue Spiele in der ersten Dezember-Welle",
+     "text": "Microsoft hat die erste Dezember-Ladung für Xbox Game Pass vorgestellt. 14 Titel kommen für PC und Xbox dazu, eine zweite Welle folgt traditionell zur Monatsmitte.",
+     "source": "WorthPlaying",
+     "url": "https://worthplaying.com/news/?gid=1949&id=10766",
+     "motif": "controller",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><g transform=\"translate(-30,24) scale(.72)\"><path class=\"f1\" d=\"M128 76h144c34 0 54 30 60 70 6 40-22 58-44 40l-30-30H142l-30 30c-22 18-50 0-44-40 6-40 26-70 60-70z\"/><rect class=\"f2\" x=\"120\" y=\"114\" width=\"44\" height=\"14\" rx=\"3\"/><rect class=\"f2\" x=\"135\" y=\"99\" width=\"14\" height=\"44\" rx=\"3\"/><circle class=\"f2\" cx=\"276\" cy=\"104\" r=\"9\"/><circle class=\"f2\" cx=\"298\" cy=\"122\" r=\"9\"/><circle class=\"f2\" cx=\"276\" cy=\"140\" r=\"9\"/><circle class=\"a\" cx=\"254\" cy=\"122\" r=\"9\"/></g><rect class=\"f2\" x=\"250\" y=\"44\" width=\"76\" height=\"104\" rx=\"6\"/><rect class=\"f1\" x=\"236\" y=\"58\" width=\"76\" height=\"104\" rx=\"6\"/><rect class=\"f2\" x=\"246\" y=\"70\" width=\"56\" height=\"54\" rx=\"3\"/><path class=\"k\" d=\"M248 140h44M248 150h28\"/><circle class=\"a\" cx=\"318\" cy=\"56\" r=\"26\"/><text x=\"318\" y=\"64\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"20\" class=\"w\">+14</text>"
+    },
+    {
+     "cat": "gaming",
+     "title": "Kirby and the World Beyond erscheint im März 2027",
+     "text": "Nintendo hat dem neuen Kirby einen Termin gegeben und neues Gameplay gezeigt. Passend dazu gibt es eigene Joy-Con 2 im Kirby-Look.",
+     "source": "WorthPlaying",
+     "url": "https://worthplaying.com/news/?gid=1949&id=10766",
+     "motif": "handheld",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><rect class=\"f1\" x=\"70\" y=\"58\" width=\"120\" height=\"128\" rx=\"12\"/><path class=\"a\" d=\"M70 70a12 12 0 0 1 12-12h96a12 12 0 0 1 12 12v26H70z\"/><text x=\"130\" y=\"84\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"700\" font-size=\"15\" class=\"w\">MÄRZ</text><text x=\"130\" y=\"154\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"42\" class=\"ink\">2027</text><path class=\"k\" d=\"M100 50v16M160 50v16\"/><rect class=\"f2\" x=\"234\" y=\"56\" width=\"52\" height=\"132\" rx=\"24\"/><rect class=\"f2\" x=\"298\" y=\"56\" width=\"52\" height=\"132\" rx=\"24\"/><circle class=\"f1\" cx=\"260\" cy=\"92\" r=\"12\"/><circle class=\"f1\" cx=\"324\" cy=\"150\" r=\"12\"/><circle class=\"ink\" cx=\"324\" cy=\"92\" r=\"4\"/><circle class=\"ink\" cx=\"260\" cy=\"150\" r=\"4\"/><path class=\"a\" d=\"M324 106l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z\"/>"
+    },
+    {
+     "cat": "gaming",
+     "title": "Dezember-Releases: Monster Hunter Wilds auf Switch 2",
+     "text": "Der Monat startet mit Dragon Quest Monsters: The Withered World am 2. Dezember. Monster Hunter Wilds landet am 4. auf der Switch 2, Professor Layton and the New World of Steam folgt am 9.",
+     "source": "Playday",
+     "url": "https://playday.one/2026/11/30/biggest-games-to-play-this-december-2026/",
+     "motif": "handheld",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><rect class=\"f2\" x=\"70\" y=\"62\" width=\"64\" height=\"124\" rx=\"24\"/><rect class=\"f2\" x=\"266\" y=\"62\" width=\"64\" height=\"124\" rx=\"24\"/><rect class=\"f1\" x=\"112\" y=\"62\" width=\"176\" height=\"124\" rx=\"6\"/><rect class=\"f2\" x=\"124\" y=\"74\" width=\"152\" height=\"100\" rx=\"3\"/><path class=\"k\" d=\"M132 166l40-44 26 22 24-18 46 40\"/><path class=\"as\" d=\"M206 84l-22 52M226 88l-22 52M246 92l-22 52\"/><circle class=\"f1\" cx=\"92\" cy=\"98\" r=\"10\"/><circle class=\"f1\" cx=\"308\" cy=\"148\" r=\"10\"/><rect class=\"ink\" x=\"300\" y=\"24\" width=\"76\" height=\"34\" rx=\"17\"/><text x=\"338\" y=\"47\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"700\" font-size=\"17\" class=\"w\">4.12.</text>"
+    },
+    {
+     "cat": "gaming",
+     "title": "GTA 6 ist der größte Launch der PlayStation-Geschichte",
+     "text": "Sony bestätigt Rekordzahlen für den Rockstar-Hit. In derselben Woche kündigte Capcom an, die Server von Exoprimal im kommenden Jahr abzuschalten.",
+     "source": "Playday",
+     "url": "https://playday.one/2026/11/29/weekly-roundup-november-23-29/",
+     "motif": "trophy",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><rect class=\"f2\" x=\"70\" y=\"160\" width=\"24\" height=\"40\" rx=\"3\"/><rect class=\"f2\" x=\"104\" y=\"138\" width=\"24\" height=\"62\" rx=\"3\"/><rect class=\"f2\" x=\"138\" y=\"148\" width=\"24\" height=\"52\" rx=\"3\"/><rect class=\"f2\" x=\"172\" y=\"116\" width=\"24\" height=\"84\" rx=\"3\"/><path class=\"k\" d=\"M226 74h-20c0 30 12 42 30 44M314 74h20c0 30-12 42-30 44\"/><path class=\"f1\" d=\"M222 56h96v44c0 34-21 54-48 54s-48-20-48-54z\"/><rect class=\"f2\" x=\"259\" y=\"154\" width=\"22\" height=\"22\"/><rect class=\"f1\" x=\"228\" y=\"176\" width=\"84\" height=\"22\" rx=\"4\"/><text x=\"270\" y=\"112\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"34\" class=\"a\">#1</text>"
+    },
+    {
+     "cat": "druck",
+     "title": "Bambu-Lab-Patent: Drucker soll fehlende Druckplatte erkennen",
+     "text": "Ein neues Patent von Bambu Lab beschreibt eine Erkennung, ob überhaupt eine Bauplatte eingelegt ist – bevor die Düse ins Leere oder ins Druckbett fährt.",
+     "source": "Fabbaloo",
+     "url": "https://www.fabbaloo.com/",
+     "motif": "printer",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><rect class=\"f1\" x=\"96\" y=\"30\" width=\"208\" height=\"180\" rx=\"10\"/><rect class=\"f2\" x=\"112\" y=\"46\" width=\"176\" height=\"148\" rx=\"4\"/><rect class=\"f1\" x=\"112\" y=\"86\" width=\"176\" height=\"9\" rx=\"2\"/><rect class=\"f1\" x=\"208\" y=\"78\" width=\"36\" height=\"32\" rx=\"5\"/><path class=\"ink\" d=\"M220 110h12l-6 10z\"/><rect class=\"k\" x=\"126\" y=\"176\" width=\"148\" height=\"9\" rx=\"2\" stroke-dasharray=\"6 6\"/><path class=\"a\" d=\"M200 120l30 52h-60z\"/><text x=\"200\" y=\"165\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"26\" class=\"w\">!</text>"
+    },
+    {
+     "cat": "druck",
+     "title": "Tencent Hy3D 3.6: KI-Modelle, die man auch drucken kann",
+     "text": "Tencents neuer 3D-Generator verspricht feinere Details. Anbieter wie Meshy, Hi3D und Tripo achten zunehmend darauf, dass die erzeugten Meshes wirklich druckbar sind.",
+     "source": "All3DP",
+     "url": "https://all3dp.com/",
+     "motif": "mesh",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><g transform=\"translate(-40,20) scale(.8)\"><path class=\"f1\" d=\"M200 32L282 76L282 168L200 212L118 168L118 76z\"/><path class=\"a\" d=\"M200 122L282 76L200 32z\"/><path class=\"k\" d=\"M200 122L200 32M200 122L282 76M200 122L282 168M200 122L200 212M200 122L118 168M200 122L118 76M200 32L282 168L118 168z\" stroke-width=\"1.5\"/></g><path class=\"k\" d=\"M228 120h40M256 108l12 12-12 12\"/><rect class=\"f1\" x=\"296\" y=\"184\" width=\"64\" height=\"12\" rx=\"2\" transform=\"translate(0 0)\"/><rect class=\"f1\" x=\"294\" y=\"170\" width=\"60\" height=\"12\" rx=\"2\" transform=\"translate(2 0)\"/><rect class=\"f1\" x=\"292\" y=\"156\" width=\"56\" height=\"12\" rx=\"2\" transform=\"translate(4 0)\"/><rect class=\"f1\" x=\"290\" y=\"142\" width=\"52\" height=\"12\" rx=\"2\" transform=\"translate(6 0)\"/><rect class=\"a\" x=\"288\" y=\"128\" width=\"48\" height=\"12\" rx=\"2\" transform=\"translate(8 0)\"/><rect class=\"f2\" x=\"280\" y=\"196\" width=\"96\" height=\"10\" rx=\"2\"/>"
+    },
+    {
+     "cat": "druck",
+     "title": "Honor zeigt eigenen Toolchanger-Drucker",
+     "text": "Auf der Formnext 2026 stand mit dem S01 ein Desktop-Drucker mit Werkzeugwechsler vom Smartphone-Hersteller Honor – ein weiterer Neuling im Consumer-Markt.",
+     "source": "All3DP",
+     "url": "https://all3dp.com/3d-printing-news/",
+     "motif": "toolhead",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><rect class=\"f1\" x=\"96\" y=\"30\" width=\"208\" height=\"180\" rx=\"10\"/><rect class=\"f2\" x=\"112\" y=\"46\" width=\"176\" height=\"148\" rx=\"4\"/><rect class=\"f1\" x=\"124\" y=\"56\" width=\"18\" height=\"22\" rx=\"3\"/><rect class=\"f1\" x=\"148\" y=\"56\" width=\"18\" height=\"22\" rx=\"3\"/><rect class=\"f1\" x=\"172\" y=\"56\" width=\"18\" height=\"22\" rx=\"3\"/><rect class=\"f1\" x=\"196\" y=\"56\" width=\"18\" height=\"22\" rx=\"3\"/><rect class=\"f1\" x=\"112\" y=\"86\" width=\"176\" height=\"9\" rx=\"2\"/><rect class=\"f1\" x=\"208\" y=\"78\" width=\"36\" height=\"32\" rx=\"5\"/><path class=\"ink\" d=\"M220 110h12l-6 10z\"/><rect class=\"f1\" x=\"176\" y=\"166\" width=\"48\" height=\"10\" rx=\"2\"/><rect class=\"f1\" x=\"180\" y=\"156\" width=\"40\" height=\"10\" rx=\"2\"/><rect class=\"a\" x=\"184\" y=\"146\" width=\"32\" height=\"10\" rx=\"2\"/><rect class=\"f1\" x=\"126\" y=\"176\" width=\"148\" height=\"9\" rx=\"2\"/><rect class=\"ink\" x=\"236\" y=\"10\" width=\"120\" height=\"30\" rx=\"15\"/><text x=\"296\" y=\"31\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"700\" font-size=\"14\" class=\"w\">Toolchanger</text>"
+    },
+    {
+     "cat": "druck",
+     "title": "Mastrex und Autodesk wollen Metalldruck vereinfachen",
+     "text": "Die beiden Firmen arbeiten zusammen, um Laser-Pulverbett-Druck (LPBF) für mehr Unternehmen zugänglich zu machen, vor allem über eine engere Software-Anbindung.",
+     "source": "3DPrint.com",
+     "url": "https://3dprint.com/337894/3d-printing-news-briefs-12-2-2026/",
+     "motif": "metal",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><rect class=\"f1\" x=\"40\" y=\"54\" width=\"150\" height=\"120\" rx=\"10\"/><path class=\"f2\" d=\"M40 66a12 12 0 0 1 12-12h126a12 12 0 0 1 12 12v14H40z\"/><path class=\"k\" d=\"M74 150l20-50h44l20 50zM94 100l22 18 22-18M116 118v32\" stroke-width=\"2\"/><path class=\"k\" d=\"M200 116h24M214 106l10 10-10 10\"/><rect class=\"f1\" x=\"276\" y=\"26\" width=\"44\" height=\"24\" rx=\"5\"/><path class=\"as\" d=\"M298 50v84\"/><rect class=\"f2\" x=\"236\" y=\"144\" width=\"124\" height=\"58\" rx=\"6\"/><circle class=\"ink\" cx=\"250\" cy=\"164\" r=\"1.8\"/><circle class=\"ink\" cx=\"266\" cy=\"164\" r=\"1.8\"/><circle class=\"ink\" cx=\"282\" cy=\"164\" r=\"1.8\"/><circle class=\"ink\" cx=\"298\" cy=\"164\" r=\"1.8\"/><circle class=\"ink\" cx=\"314\" cy=\"164\" r=\"1.8\"/><circle class=\"ink\" cx=\"330\" cy=\"164\" r=\"1.8\"/><circle class=\"ink\" cx=\"346\" cy=\"164\" r=\"1.8\"/><circle class=\"ink\" cx=\"250\" cy=\"182\" r=\"1.8\"/><circle class=\"ink\" cx=\"266\" cy=\"182\" r=\"1.8\"/><circle class=\"ink\" cx=\"282\" cy=\"182\" r=\"1.8\"/><circle class=\"ink\" cx=\"298\" cy=\"182\" r=\"1.8\"/><circle class=\"ink\" cx=\"314\" cy=\"182\" r=\"1.8\"/><circle class=\"ink\" cx=\"330\" cy=\"182\" r=\"1.8\"/><circle class=\"ink\" cx=\"346\" cy=\"182\" r=\"1.8\"/><rect class=\"f1\" x=\"270\" y=\"124\" width=\"56\" height=\"20\" rx=\"3\"/><circle class=\"a\" cx=\"298\" cy=\"134\" r=\"7\"/>"
+    },
+    {
+     "cat": "ki",
+     "title": "„Slopaganda“ ist Oxfords Wort des Jahres",
+     "text": "Oxford University Press kürt den Mix aus KI-Ramsch und Propaganda zum Wort des Jahres 2026. Die Nutzung des Begriffs ist binnen zwölf Monaten um rund 1.300 Prozent gestiegen.",
+     "source": "AI Weekly / BBC",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-01",
+     "motif": "word",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><path class=\"f1\" d=\"M70 112l90-40v118l-90-40z\"/><rect class=\"f2\" x=\"48\" y=\"108\" width=\"26\" height=\"34\" rx=\"5\"/><path class=\"k\" d=\"M96 150l8 40h18l-6-36\"/><path class=\"f1\" d=\"M196 52h152a12 12 0 0 1 12 12v50a12 12 0 0 1-12 12h-96l-24 20v-20h-32a12 12 0 0 1-12-12V64a12 12 0 0 1 12-12z\"/><text x=\"276\" y=\"100\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"28\" class=\"ink\">Slop</text><path class=\"f2\" d=\"M226 146h104a10 10 0 0 1 10 10v30a10 10 0 0 1-10 10h-104a10 10 0 0 1-10-10v-30a10 10 0 0 1 10-10z\"/><path class=\"as\" d=\"M236 170h84\"/>"
+    },
+    {
+     "cat": "ki",
+     "title": "Google plant Suche als persönlichen Agenten",
+     "text": "Ein internes Papier von Such-Chefin Liz Reid skizziert für 2027 eine Suche, die im Namen der Nutzer handelt – dafür bräuchte sie tiefen Zugriff auf Apps und Daten.",
+     "source": "AI Weekly / Business Insider",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-01",
+     "motif": "search",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><path class=\"k\" d=\"M210 150l54 46\" stroke-width=\"16\"/><circle class=\"f1\" cx=\"168\" cy=\"110\" r=\"66\"/><circle class=\"f2\" cx=\"168\" cy=\"110\" r=\"48\"/><path class=\"k\" stroke-width=\"1.5\" d=\"M168 110L140 86\"/><rect class=\"a\" x=\"128\" y=\"74\" width=\"24\" height=\"24\" rx=\"6\"/><path class=\"k\" stroke-width=\"1.5\" d=\"M168 110L196 86\"/><rect class=\"f1\" x=\"184\" y=\"74\" width=\"24\" height=\"24\" rx=\"6\"/><path class=\"k\" stroke-width=\"1.5\" d=\"M168 110L140 134\"/><rect class=\"f1\" x=\"128\" y=\"122\" width=\"24\" height=\"24\" rx=\"6\"/><path class=\"k\" stroke-width=\"1.5\" d=\"M168 110L196 134\"/><rect class=\"f1\" x=\"184\" y=\"122\" width=\"24\" height=\"24\" rx=\"6\"/><circle class=\"ink\" cx=\"168\" cy=\"110\" r=\"6\"/><rect class=\"ink\" x=\"286\" y=\"40\" width=\"76\" height=\"34\" rx=\"17\"/><text x=\"324\" y=\"63\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"700\" font-size=\"17\" class=\"w\">2027</text>"
+    },
+    {
+     "cat": "ki",
+     "title": "China verlangt Exportlizenz für schwere Laufroboter",
+     "text": "Ab dem 29. Dezember brauchen Laufroboter ab 80 kg oder mit 20 km/h Laufgeschwindigkeit eine Exportgenehmigung. Humanoide Roboter sind ausgenommen.",
+     "source": "AI Weekly / Nikkei Asia",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-01",
+     "motif": "robot",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><path class=\"k\" d=\"M110 128l-12 36l6 40\" stroke-width=\"7\"/><path class=\"k\" d=\"M140 128l12 36l-6 40\" stroke-width=\"7\"/><path class=\"k\" d=\"M196 128l-12 36l6 40\" stroke-width=\"7\"/><path class=\"k\" d=\"M224 128l12 36l-6 40\" stroke-width=\"7\"/><rect class=\"f1\" x=\"84\" y=\"84\" width=\"160\" height=\"56\" rx=\"16\"/><rect class=\"f2\" x=\"230\" y=\"60\" width=\"54\" height=\"38\" rx=\"10\"/><rect class=\"ink\" x=\"262\" y=\"72\" width=\"14\" height=\"8\" rx=\"3\"/><g transform=\"rotate(8 320 120)\"><rect class=\"f1\" x=\"282\" y=\"64\" width=\"80\" height=\"104\" rx=\"6\"/><path class=\"k\" d=\"M296 86h52M296 100h52M296 114h36\"/><circle class=\"a\" cx=\"338\" cy=\"146\" r=\"18\"/><path class=\"kw\" d=\"M330 146l6 6 10-12\"/></g>"
+    },
+    {
+     "cat": "pc",
+     "title": "Nvidia plant angeblich den Start der RTX 60",
+     "text": "Laut Berichten hat Nvidia mit der Planung des Release-Fahrplans für die GeForce-RTX-60-Generation (Rubin) begonnen. Leaker kopite7kimi nennt erste Chip-Aufteilungen, ein Termin steht nicht fest.",
+     "source": "Wccftech / Guru3D",
+     "url": "https://wccftech.com/alienware-turns-30-by-dropping-the-worlds-first-39-inch-5k-oled-monitor/",
+     "motif": "gpu",
+     "top": true,
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><g transform=\"translate(-30,0) scale(.82)\"><rect class=\"f2\" x=\"62\" y=\"74\" width=\"16\" height=\"122\" rx=\"3\"/><rect class=\"f1\" x=\"74\" y=\"80\" width=\"268\" height=\"108\" rx=\"12\"/><rect class=\"f2\" x=\"120\" y=\"188\" width=\"120\" height=\"12\" rx=\"2\"/><circle class=\"f2\" cx=\"150\" cy=\"134\" r=\"40\"/><circle class=\"k\" cx=\"150\" cy=\"134\" r=\"26\"/><circle class=\"f1\" cx=\"150\" cy=\"134\" r=\"9\"/><circle class=\"f2\" cx=\"266\" cy=\"134\" r=\"40\"/><circle class=\"k\" cx=\"266\" cy=\"134\" r=\"26\"/><circle class=\"f1\" cx=\"266\" cy=\"134\" r=\"9\"/><rect class=\"a\" x=\"88\" y=\"90\" width=\"38\" height=\"5\" rx=\"2\"/><text x=\"208\" y=\"66\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"22\" class=\"ink\">RTX 60</text></g><path class=\"k\" d=\"M300 196V60\" stroke-dasharray=\"4 8\"/><circle class=\"f2\" cx=\"300\" cy=\"180\" r=\"9\"/><circle class=\"f2\" cx=\"300\" cy=\"140\" r=\"9\"/><circle class=\"f1\" cx=\"300\" cy=\"100\" r=\"9\"/><circle class=\"a\" cx=\"300\" cy=\"60\" r=\"16\"/><text x=\"300\" y=\"67\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"20\" class=\"w\">?</text>"
+    },
+    {
+     "cat": "pc",
+     "title": "GeForce-Treiber 621.47 WHQL ist da",
+     "text": "Der neue Game-Ready-Treiber optimiert für mehrere Dezember-Releases und behebt Fehler bei Anzeige, Rendering und Videowiedergabe.",
+     "source": "Guru3D",
+     "url": "https://www.guru3d.com/",
+     "motif": "driver",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><rect class=\"f1\" x=\"70\" y=\"40\" width=\"260\" height=\"164\" rx=\"12\"/><path class=\"f2\" d=\"M70 52a12 12 0 0 1 12-12h236a12 12 0 0 1 12 12v18H70z\"/><circle class=\"ink\" cx=\"88\" cy=\"55\" r=\"3.5\"/><circle class=\"ink\" cx=\"102\" cy=\"55\" r=\"3.5\"/><text x=\"200\" y=\"124\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"44\" class=\"ink\">621.47</text><rect class=\"f2\" x=\"110\" y=\"152\" width=\"180\" height=\"12\" rx=\"6\"/><rect class=\"a\" x=\"110\" y=\"152\" width=\"180\" height=\"12\" rx=\"6\"/><path class=\"k\" d=\"M180 182l12 12 24-24\" stroke-width=\"3\"/>"
+    },
+    {
+     "cat": "pc",
+     "title": "Nova Lake-S: neue Boxed-Kühler und erster Lenovo-PC",
+     "text": "Intel soll für Nova Lake-S zwei höhere Boxed-Kühler vorbereiten. Ein Lenovo-Legion-Fertig-PC mit Z990-Board und RTX 5070 Ti ist bereits aufgetaucht – Start wohl Anfang 2027.",
+     "source": "Wccftech",
+     "url": "https://wccftech.com/alienware-turns-30-by-dropping-the-worlds-first-39-inch-5k-oled-monitor/",
+     "motif": "cooler",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><rect class=\"f2\" x=\"85\" y=\"196\" width=\"60\" height=\"12\" rx=\"3\"/><rect class=\"f1\" x=\"70\" y=\"188\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"178\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"168\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"158\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"148\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"138\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"128\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"118\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"108\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"98\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"70\" y=\"88\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f2\" x=\"58\" y=\"92\" width=\"50\" height=\"50\" rx=\"8\"/><circle class=\"f1\" cx=\"83\" cy=\"117\" r=\"19\"/><circle class=\"k\" cx=\"83\" cy=\"117\" r=\"6\"/><rect class=\"f2\" x=\"211\" y=\"196\" width=\"60\" height=\"12\" rx=\"3\"/><rect class=\"f1\" x=\"196\" y=\"188\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"178\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"168\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"158\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"148\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"138\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"128\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"118\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"108\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"98\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"88\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"78\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f1\" x=\"196\" y=\"68\" width=\"90\" height=\"7\" rx=\"2\"/><rect class=\"f2\" x=\"184\" y=\"72\" width=\"50\" height=\"50\" rx=\"8\"/><circle class=\"f1\" cx=\"209\" cy=\"97\" r=\"19\"/><circle class=\"k\" cx=\"209\" cy=\"97\" r=\"6\"/><rect class=\"f1\" x=\"318\" y=\"96\" width=\"56\" height=\"108\" rx=\"6\"/><rect class=\"f2\" x=\"326\" y=\"106\" width=\"40\" height=\"80\" rx=\"3\"/><circle class=\"a\" cx=\"364\" cy=\"102\" r=\"3\"/>"
+    },
+    {
+     "cat": "pc",
+     "title": "Cerebras zeigt dritten Wafer-Scale-Chip",
+     "text": "Der KI-Chip belegt einen ganzen Wafer: rund 900.000 Kerne und 4 Billionen Transistoren, laut Hersteller 57-mal größer als die größte GPU.",
+     "source": "Wccftech",
+     "url": "https://wccftech.com/alienware-turns-30-by-dropping-the-worlds-first-39-inch-5k-oled-monitor/",
+     "motif": "wafer",
+     "svg": "<ellipse class=\"sh\" cx=\"200\" cy=\"216\" rx=\"140\" ry=\"11\"/><circle class=\"f1\" cx=\"150\" cy=\"122\" r=\"96\"/><rect class=\"f2\" x=\"82\" y=\"76\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"82\" y=\"98\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"82\" y=\"120\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"82\" y=\"142\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"82\" y=\"164\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"104\" y=\"54\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"104\" y=\"76\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"104\" y=\"98\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"104\" y=\"120\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"104\" y=\"142\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"104\" y=\"164\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"126\" y=\"54\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"126\" y=\"76\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"126\" y=\"98\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"126\" y=\"120\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"126\" y=\"142\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"126\" y=\"164\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"126\" y=\"186\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"148\" y=\"54\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"148\" y=\"76\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"148\" y=\"98\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"148\" y=\"120\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"148\" y=\"142\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"148\" y=\"164\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"148\" y=\"186\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"170\" y=\"54\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"170\" y=\"76\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"170\" y=\"98\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"170\" y=\"120\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"170\" y=\"142\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"170\" y=\"164\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"170\" y=\"186\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"192\" y=\"54\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"192\" y=\"76\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"192\" y=\"98\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"192\" y=\"120\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"192\" y=\"142\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"192\" y=\"164\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"214\" y=\"98\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"214\" y=\"120\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f2\" x=\"214\" y=\"142\" width=\"18\" height=\"18\" rx=\"2\"/><rect class=\"f1\" x=\"290\" y=\"150\" width=\"40\" height=\"40\" rx=\"4\"/><rect class=\"a\" x=\"300\" y=\"160\" width=\"20\" height=\"20\" rx=\"2\"/><text x=\"310\" y=\"120\" text-anchor=\"middle\" font-family=\"Inter Tight,sans-serif\" font-weight=\"800\" font-size=\"30\" class=\"ink\">57×</text>"
+    }
+   ]
+  }
+ ]
+}
